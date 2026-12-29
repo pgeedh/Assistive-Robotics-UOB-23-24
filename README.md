@@ -1,29 +1,49 @@
-# Assistive Robotics: Pepper and TurtleBot Studies for Claudia
+# Assistive Robotics
 
-## Overview
+MSc Robotics, University of Bristol and UWE Bristol (2023-2024)
 
-This repository contains research summaries on assistive robotics focusing on the Pepper and TurtleBot robots. The studies explore how these robots can enhance social engagement and mobility assistance for individuals with specific needs, like Claudia.
+Coursework on assistive robots for daily living: a group study using the Pepper and TurtleBot 4 robots, and an individual literature review on the ethics of socially assistive robots.
 
-## Key Insights
+## Contents
 
-1. **Social and Emotional Support with Pepper:** Pepper significantly improves mental health and social well-being by providing companionship, facilitating conversations, and assisting with daily tasks.
-2. **Mobility and Independence with TurtleBot:** TurtleBot aids individuals with mobility impairments, enhancing independence through reliable indoor navigation, tested extensively in ROS simulations.
+| File | What it is |
+|---|---|
+| [Group report](Reports%20and%20Presentation/Assistive_Robotics_Group_Report.pdf) | Design of the Pepper and TurtleBot 4 assistive tasks, with hazard analysis |
+| [Group presentation](Reports%20and%20Presentation/Assistive_Robotics_Presentaion.pdf) | Slides for the group project |
+| [Literature review](Literature_Review/Assistive_Robotics_Assessment_Litreture_Review.pdf) | Ethical, legal and social issues of socially assistive robots |
 
-## Case Study: Claudia
+## The persona: Claudia
 
-Claudia is a 54-year-old residing alone and facing significant challenges due to severe glaucoma and diabetes. She is partially sighted, with her visual impairment primarily caused by glaucoma—a condition characterized by increased fluid pressure in the eye leading to optic nerve damage. This condition has progressively diminished her vision, undermining her confidence and restricting her mobility.
+Claudia is a fictional persona used to set the requirements. She is 54, lives alone, is partially sighted because of glaucoma, has diabetes and has had a recent fall. Her daughter lives in Australia.
 
-### Challenges
+## Group study
 
-- **Visual Impairment:** Severe glaucoma has significantly reduced her vision.
-- **Mobility Issues:** Diabetes-related circulatory issues and a recent fall have exacerbated her physical frailty.
-- **Isolation:** Geographical distance from her daughter in Australia intensifies her loneliness.
-- **Daily Tasks:** Difficulty in locating everyday objects due to visual impairment.
+The design follows the HARE model (Human, Abilities, Robot, Environment).
 
-### Assistive Solutions
+**Social assistance with Pepper.** A morning routine built in Choregraphe: Pepper asks how Claudia feels, reminds her to take her medication and leads eye, breathing and seated leg exercises.
 
-- **Pepper Robot:** Can provide companionship, reminders for medication, and assist with locating objects using voice commands and interactive prompts. Pepper's interactive capabilities can help reduce loneliness and enhance social engagement.
-- **TurtleBot:** Can help navigate her home, enhancing her mobility and ensuring safe movement, especially in avoiding obstacles and reducing fall risks.
+**Physical assistance with TurtleBot 4.** A design for finding and retrieving household objects, using LiDAR SLAM for navigation, an RGB-D camera with YOLOv9 for object detection, and a manipulator. It is described through flow diagrams, a user interface mock-up and a modified home layout.
 
-Claudia falls into Category 4 (Vulnerable) on the Clinical Frailty Scale (CFS), marked by her severe glaucoma and diabetes, leading to partial sight loss and decreased physical stability. Her recent fall indicates declining strength and increased need for assistive support.
+**Main limitations.** Pepper's scripted dialogue does not respond to non-verbal cues. Object search affects battery life and waiting time. A robot arm near a partially sighted user needs careful safety measures.
 
+## Literature review
+
+An individual review asking how socially assistive robots can improve lives while protecting autonomy and privacy. It covers data protection, liability, the role of caregivers and the risk of replacing human contact.
+
+## Authors
+
+The group report is by Pruthvi Geedh, Yazan Adi and Moses Adebayo. The literature review is by Pruthvi Geedh.
+
+## About me
+
+I'm **Pruthvi Geedh**, a robotics and physical AI engineer in London. I studied MSc Robotics at the University of Bristol, lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community.
+
+[Website](https://pruthvigeedh.com) · [LinkedIn](https://linkedin.com/in/pruthvigeedh) · [X](https://x.com/pgeedh99) · [Newsletter](https://pruthvigeedh.substack.com)
+
+## Academic integrity
+
+This repository is for learning and reference. Do not submit any of it as your own assessed work. Cite what you use and follow your university's rules on plagiarism, collusion and the use of AI tools. It is not official University of Bristol or UWE Bristol material.
+
+## Licence
+
+[MIT](LICENSE). Figures from third-party sources in the reports remain the property of their owners.
