@@ -4,6 +4,8 @@ MSc Robotics, University of Bristol and UWE Bristol (2023-2024)
 
 Coursework on assistive robots for daily living: a group study using the Pepper and TurtleBot 4 robots, and an individual literature review on the ethics of socially assistive robots.
 
+<p align="center"><img src="images/pepper.jpg" width="70%" alt="The Pepper robot with green eyes"/></p>
+
 ## Contents
 
 | File | What it is |
@@ -22,7 +24,28 @@ The design follows the HARE model (Human, Abilities, Robot, Environment).
 
 **Social assistance with Pepper.** A morning routine built in Choregraphe: Pepper asks how Claudia feels, reminds her to take her medication and leads eye, breathing and seated leg exercises.
 
+<table>
+<tr>
+<td width="33%"><img src="images/exercise-eyes.jpg" alt="Pepper demonstrating the eye exercise"/></td>
+<td width="33%"><img src="images/exercise-breathing.jpg" alt="Pepper demonstrating the breathing exercise"/></td>
+<td width="33%"><img src="images/exercise-leg.jpg" alt="Pepper demonstrating the leg raise"/></td>
+</tr>
+<tr>
+<td align="center">Eye exercise</td>
+<td align="center">Breathing exercise</td>
+<td align="center">Leg raise, mimicked with one arm</td>
+</tr>
+</table>
+
+![Flow diagram of Pepper's medication reminder and exercise routine](images/flow-pepper.png)
+
+![HARE model for the Pepper task](images/hare-pepper.png)
+
 **Physical assistance with TurtleBot 4.** A design for finding and retrieving household objects, using LiDAR SLAM for navigation, an RGB-D camera with YOLOv9 for object detection, and a manipulator. It is described through flow diagrams, a user interface mock-up and a modified home layout.
+
+![Flow diagram of the TurtleBot 4 medication reminder and object retrieval task](images/flow-turtlebot.png)
+
+![App screen designs: login, home, well-being check, settings and object detection](images/app-screens.png)
 
 **Main limitations.** Pepper's scripted dialogue does not respond to non-verbal cues. Object search affects battery life and waiting time. A robot arm near a partially sighted user needs careful safety measures.
 
